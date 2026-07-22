@@ -1,0 +1,17 @@
+[package]
+name = "weifmt"
+version = "0.1.0"
+edition = "2021"
+authors = ["rinidadsnowcone"]
+license = "MIT"
+description = "Format wei amounts as decimal ether strings without floating point"
+
+[dependencies]
+
+[lib]
+name = "weifmt"
+path = "src/lib.rs"
+
+[[bin]]
+name = "weifmt"
+path = "src/main.rs"
